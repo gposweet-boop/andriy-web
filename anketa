@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>Форма</title>
+</head>
+<body bgcolor="#ClFFCl">
+<form name="form1" action="mail@ukr.net">
+<fieldset style="width: 330px;">
+
+<legend>Форма</legend>
+<p align="left">
+<b>Заповніть поля анкети</p>
+<table>
+<tr>
+<td><p>Ваше ім'я: </p></td>
+<td> <INPUT Name="data" Size="20" </td></tr>
+<td><p>Ваше прізвище: </p></td>
+<td> <INPUT Name="data" Size="20" </td></tr>
+<tr>
+<td><p>Ваша стать: </p></td>
+<td> <INPUT Name="sobstv" Size="20" type="radio" value="gos"> Чоловік <bг>
+<input name="sobstv" type="radio" value="chast"> Жинка <bг> </td></tr>
+<tr>
+<td><p>Послуги якої сотової компанії Ви користуєтесь:</p></td>
+<td> <p>
+<input type="checkbox" name="ins1" value="a1"> Kyivstar<br>
+<input type="checkbox" name="ins2" value="a2"> Vodafone<br>
+<input type="checkbox" name="ins3" value="a3"> Ukraina<br>
+<input type="checkbox" name="ins4" value="a4"> TernopilSido<br>
+<input type="checkbox" name="ins5" value="a5"> MasloPhone</р></td></tr>
+<tr>
+<td><p>Залиште власні пропозиції: </p></td>
+<td>
+<textarea name="textarea" required maxlength="100"></textarea>
+</table>
+<p><input Type=reset Value= "Очистити бланк"></р>
+<p><input type= "submit" Value="Відправити анкету"></р>
+</form>
+
+</body>
+</html>
